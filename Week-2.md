@@ -39,7 +39,7 @@ eg. 10 000 > 10 number input
 
 **Growth Rate of Running time**
 
-<a href="https://drive.google.com/uc?export=view&id=1gIzwiiwcnsJxKyybPsCarlh3-duzzJ50"><img alt="Growth Rate of running time" width=280px height=300px title="Click for a larger version."></a>
+<a href="https://drive.google.com/uc?export=view&id=1gIzwiiwcnsJxKyybPsCarlh3-duzzJ50"><img alt="Growth Rate of running time" src="https://drive.google.com/uc?export=view&id=1gIzwiiwcnsJxKyybPsCarlh3-duzzJ50" width=380px height=300px title="Click for a larger version."></a>
 
 **Function in order of increasing growth rate**
 
@@ -50,11 +50,10 @@ eg. 10 000 > 10 number input
 Big-Oh notation expresses the running time of an algorithm, formally termed as the computational complexity, using the function form O() with the dominant term as the parameter
 eg. cubic function is thus: O(N^3)
 
-
 **Remember that in the Big-Oh notation**
 * Only the most dominant term is mentioned.
     * N^2 + N is O(N^2).
 * Constants are ignored.
     * 5N and 2N are both O(N).
 * The analysis only holds for sufficiently large input size.
-    * For small amounts of input the complexity analysis is meaningless, and it is usually better to select an algorithm that is simple to implement.
+    * For small amounts of input the complexity analysis is meaningless, and it is usually better to select an algorithm that is simple to implement.## 
