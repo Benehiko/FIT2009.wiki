@@ -57,3 +57,19 @@ eg. cubic function is thus: O(N^3)
     * 5N and 2N are both O(N).
 * The analysis only holds for sufficiently large input size.
     * For small amounts of input the complexity analysis is meaningless, and it is usually better to select an algorithm that is simple to implement.## 
+
+
+***
+
+- Big-Oh
+  - T(N) is O(F(N)) if there are positive constants c and N0 such that T(N) ≤ cF(N) when N >= N0.
+- Big-Omega
+  - T(N) is omega(F(N)) if there are positive constants c and N0 such that T(N) >= cF(N) when N >= N0.
+- Big-Theta
+  - T(N) is theta(F(N)) if and only if T(N) is O(F(N)) and T(N) is omega(F(N)).
+- Little-Oh
+  - T(N) is o(F(N)) if and only if T(N) is O(F(N)) and T(N) is not theta(F(N)).
+
+<a href="https://drive.google.com/uc?export=view&id=1mqijHnkUZWEJLMug94zmeEYkZx765iKZ"><img src="https://drive.google.com/uc?export=view&id=1mqijHnkUZWEJLMug94zmeEYkZx765iKZ" width=400px height=380px title="Click for the larger version."/></a>
+
+***
